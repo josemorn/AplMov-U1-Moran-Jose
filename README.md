@@ -16,7 +16,16 @@ La pantalla envía eventos al ViewModel, este usa el dominio y el repositorio, y
 Abrir en Android Studio, sincronizar Gradle y ejecutar en un dispositivo con API 26 o superior. Pruebas: `./gradlew test`.
 
 ## Capturas
-(agregar)
+### Crear reserva
+![Crear](capturas/crear.png)
+### Estado conservado al girar
+![Girar](capturas/girar.png)
+### Cancelación permitida
+![Cancelado](capturas/cancelado.png)
+### Cancelación rechazada
+![Rechazo](capturas/rechazo.png)
+### Pruebas unitarias
+![Pruebas](capturas/pruebas.png)
 
 ## Autor
-Nombre, carrera, correo
+José Morán - UPS - jmoranf1@est.ups.edu.ec
